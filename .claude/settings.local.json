@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(pkill *)",
+      "Bash(npm install *)",
+      "Bash(lsof -ti:5173)",
+      "Bash(xargs kill -9)",
+      "Bash(lsof -ti:5176)",
+      "Bash(lsof -ti:5175)",
+      "Bash(lsof -ti:5174)",
+      "Bash(lsof -ti:5181)",
+      "Bash(lsof -ti:5183)",
+      "Bash(lsof -ti:5185)",
+      "Bash(lsof -ti:5187)",
+      "Bash(lsof -ti:5189)",
+      "WebFetch(domain:platform.xiaomimimo.com)",
+      "Bash(lsof -ti:5191)",
+      "Bash(lsof -ti:5193)",
+      "Bash(lsof -ti:5195)",
+      "Bash(lsof -ti:5197)",
+      "Bash(lsof -ti:5199)",
+      "Bash(lsof -ti:5201)",
+      "Bash(lsof -ti:5203)",
+      "Bash(lsof -ti:5205)",
+      "WebSearch",
+      "mcp__ide__getDiagnostics"
+    ]
+  }
+}
